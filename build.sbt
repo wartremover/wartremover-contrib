@@ -122,7 +122,7 @@ lazy val coreSettings = Def.settings(
   libraryDependencies ++= Seq(
     "joda-time" % "joda-time" % "2.15.2" % Test,
     "org.scalacheck" %% "scalacheck" % "1.20.0" % Test,
-    "org.scalameta" %% "munit" % "1.3.6" % Test,
+    "org.scalameta" %% "munit" % "1.3.7" % Test,
   )
 )
 
