@@ -8,7 +8,7 @@ def sbt1 = "1.13.2"
 
 Global / onChangedBuildSource := ReloadOnSourceChanges
 
-val wartremoverVersion = "3.6.3"
+val wartremoverVersion = "3.7.0"
 
 val scala212Versions = Seq(
   "2.12.20",
